@@ -34,3 +34,9 @@ To configure integration in Home Assistant, go to **Settings** >> **Devices & se
 [paypal-me]: https://www.paypal.me/bieniu79
 [revolut-me]: https://revolut.me/maciejbieniek
 [revolut-me-shield]: https://img.shields.io/static/v1.svg?label=%20&message=Revolut&logo=revolut
+
+## GASZU fork / mirror
+
+![GASZU fork / mirror](assets/branding/gaszu-logo-128.png)
+
+This GASZU mark identifies this fork only. Original project and attribution: [bieniu/ha-meteo-imgw-pib](https://github.com/bieniu/ha-meteo-imgw-pib). The original application, authorship, logo and licensing are unchanged. Documentation-only branding added by GASZU on 2026-12-27.
